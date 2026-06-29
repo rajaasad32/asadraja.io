@@ -3,9 +3,675 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome</title>
+  <meta name="description" content="Assad Raja — Full Stack Software Engineer with 8+ years building scalable SaaS platforms, enterprise software, and modern web applications with Laravel, Vue.js, React.js, and Node.js.">
+  <meta name="keywords" content="Full Stack Developer, Laravel Developer, Vue.js, React.js, SaaS Development, Assad Raja">
+  <meta name="author" content="Assad Raja">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Assad Raja | Full Stack Software Engineer">
+  <meta property="og:description" content="Building modern web applications that scale. Available for freelance and remote opportunities.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0e1a">
+  <title>Assad Raja | Full Stack Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Assad Raja",
+    "jobTitle": "Full Stack Software Engineer",
+    "url": "https://asadraja.io",
+    "email": "rajaassad32@gmail.com",
+    "sameAs": [
+      "https://github.com/rajaasad32",
+      "https://www.linkedin.com/in/assad-raja-788b43299/"
+    ],
+    "knowsAbout": ["Laravel", "Vue.js", "React.js", "Node.js", "SaaS Development"]
+  }
+  </script>
 </head>
 <body>
-  <h1>Welcome</h1>
+  <a href="#home" class="skip-link">Skip to main content</a>
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo" aria-label="Assad Raja Home">Assad<span>.dev</span></a>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-glow-secondary" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              Available for Freelance &amp; Remote Work
+            </div>
+            <h1 class="hero-title" id="hero-title">
+              Building <span class="gradient-text">Modern Web Applications</span> That Scale
+            </h1>
+            <p class="hero-subtitle">
+              Hi, I'm Assad Raja, a Full Stack Software Engineer with 8+ years of experience building scalable SaaS platforms, enterprise software, and modern web applications using Laravel, Vue.js, React.js, Node.js, PHP, and cloud technologies.
+            </p>
+            <div class="btn-group">
+              <a href="#contact" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                Hire Me
+              </a>
+              <a href="#projects" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                View Projects
+              </a>
+              <a href="docs/CVAsadAli-1.pdf" class="btn btn-secondary" download="Assad-Raja-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Download resume PDF">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Resume
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <div class="hero-stat-value">8+</div>
+                <div class="hero-stat-label">Years Experience</div>
+              </div>
+              <div>
+                <div class="hero-stat-value">50+</div>
+                <div class="hero-stat-label">Projects Completed</div>
+              </div>
+              <div>
+                <div class="hero-stat-value">30+</div>
+                <div class="hero-stat-label">Happy Clients</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image-wrapper">
+              <div class="hero-image-ring" aria-hidden="true"></div>
+              <div class="hero-image">
+                <img src="images/coder.jpg" alt="Assad Raja — Full Stack Software Engineer" width="320" height="320" loading="eager" decoding="async" fetchpriority="high">
+              </div>
+              <div class="hero-code-snippet" aria-hidden="true">
+                <span class="code-keyword">const</span> engineer = {<br>
+                &nbsp;&nbsp;name: <span class="code-string">"Assad Raja"</span>,<br>
+                &nbsp;&nbsp;stack: [<span class="code-string">"Laravel"</span>, <span class="code-string">"Vue"</span>],<br>
+                &nbsp;&nbsp;<span class="code-func">build</span>: () =&gt; <span class="code-string">"scale"</span><br>
+                };
+              </div>
+              <div class="floating-badge floating-badge--1 animate-float">
+                <svg viewBox="0 0 24 24" fill="#f05340" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                Laravel
+              </div>
+              <div class="floating-badge floating-badge--2 animate-float-delayed">
+                <svg viewBox="0 0 24 24" fill="#42b883" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
+                Vue.js
+              </div>
+              <div class="floating-badge floating-badge--3 animate-float-slow">
+                <svg viewBox="0 0 24 24" fill="#61dafb" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M2 12h20" stroke="#61dafb" fill="none"/></svg>
+                React
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title" id="about-title">Crafting Digital Solutions That <span class="gradient-text">Drive Results</span></h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="images/asad-1.jpg" alt="Assad Raja — Software Developer" width="480" height="600" loading="lazy" decoding="async">
+          </div>
+          <div class="about-text reveal reveal-delay-2">
+            <p>Hi, I'm <strong>Assad Raja</strong>.</p>
+            <p>I am a Full Stack Software Engineer with over 8 years of software development experience. I build scalable, secure, and production-ready applications for startups and enterprises.</p>
+            <p>From multi-tenant SaaS platforms to enterprise CRM and ERP systems, I bring deep technical expertise and a product-focused mindset to every project I work on.</p>
+            <div class="about-specializations">
+              <span class="tag">Laravel</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">PHP</span>
+              <span class="tag">DotNet</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">SaaS Development</span>
+              <span class="tag">Multi-Tenant Systems</span>
+              <span class="tag">AI Integration</span>
+              <span class="tag">Cloud Applications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Skills</span>
+          <h2 class="section-title" id="skills-title">Technical <span class="gradient-text">Expertise</span></h2>
+          <p class="section-subtitle">A comprehensive toolkit for building modern, scalable applications.</p>
+        </header>
+        <div class="skills-categories">
+          <div class="reveal">
+            <h3 class="skill-category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              Backend
+            </h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card" style="--skill-level: 95%"><div class="skill-card-header"><div class="skill-icon">🐘</div><span class="skill-name">Laravel</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 92%"><div class="skill-card-header"><div class="skill-icon">🐘</div><span class="skill-name">PHP</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 88%"><div class="skill-card-header"><div class="skill-icon">🟢</div><span class="skill-name">Node.js</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 85%"><div class="skill-card-header"><div class="skill-icon">⚡</div><span class="skill-name">Express.js</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 82%"><div class="skill-card-header"><div class="skill-icon">🔷</div><span class="skill-name">DotNet</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+            </div>
+          </div>
+          <div class="reveal">
+            <h3 class="skill-category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              Frontend
+            </h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card" style="--skill-level: 90%"><div class="skill-card-header"><div class="skill-icon">📱</div><span class="skill-name">Flutter</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 94%"><div class="skill-card-header"><div class="skill-icon">💚</div><span class="skill-name">Vue.js</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 90%"><div class="skill-card-header"><div class="skill-icon">⚛️</div><span class="skill-name">React.js</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 93%"><div class="skill-card-header"><div class="skill-icon">JS</div><span class="skill-name">JavaScript</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 88%"><div class="skill-card-header"><div class="skill-icon">TS</div><span class="skill-name">TypeScript</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 96%"><div class="skill-card-header"><div class="skill-icon">5</div><span class="skill-name">HTML5</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 94%"><div class="skill-card-header"><div class="skill-icon">3</div><span class="skill-name">CSS3</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 92%"><div class="skill-card-header"><div class="skill-icon">🌊</div><span class="skill-name">Tailwind CSS</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 90%"><div class="skill-card-header"><div class="skill-icon">B</div><span class="skill-name">Bootstrap</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+            </div>
+          </div>
+          <div class="reveal">
+            <h3 class="skill-category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              Database
+            </h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card" style="--skill-level: 93%"><div class="skill-card-header"><div class="skill-icon">🐬</div><span class="skill-name">MySQL</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 85%"><div class="skill-card-header"><div class="skill-icon">🗄️</div><span class="skill-name">SQL Server</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 82%"><div class="skill-card-header"><div class="skill-icon">🐘</div><span class="skill-name">PostgreSQL</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 80%"><div class="skill-card-header"><div class="skill-icon">🍃</div><span class="skill-name">MongoDB</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+            </div>
+          </div>
+          <div class="reveal">
+            <h3 class="skill-category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              Cloud &amp; Tools
+            </h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card" style="--skill-level: 85%"><div class="skill-card-header"><div class="skill-icon">☁️</div><span class="skill-name">AWS</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 88%"><div class="skill-card-header"><div class="skill-icon">🌊</div><span class="skill-name">DigitalOcean</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 90%"><div class="skill-card-header"><div class="skill-icon">🛡️</div><span class="skill-name">Cloudflare</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 95%"><div class="skill-card-header"><div class="skill-icon">📦</div><span class="skill-name">Git</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 82%"><div class="skill-card-header"><div class="skill-icon">🐳</div><span class="skill-name">Docker</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 90%"><div class="skill-card-header"><div class="skill-icon">📮</div><span class="skill-name">Postman</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 88%"><div class="skill-card-header"><div class="skill-icon">🎨</div><span class="skill-name">Figma</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+              <div class="skill-card glass-card" style="--skill-level: 92%"><div class="skill-card-header"><div class="skill-icon">🤖</div><span class="skill-name">Cursor AI</span></div><div class="skill-bar"><div class="skill-bar-fill"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Services</span>
+          <h2 class="section-title" id="services-title">What I <span class="gradient-text">Deliver</span></h2>
+          <p class="section-subtitle">End-to-end development services tailored for startups, enterprises, and growing businesses.</p>
+        </header>
+        <div class="services-grid">
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="service-title">SaaS Development</h3><p class="service-desc">Scalable multi-tenant SaaS platforms built for growth and recurring revenue.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><h3 class="service-title">Laravel Development</h3><p class="service-desc">Robust backend systems with clean architecture and enterprise-grade security.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div><h3 class="service-title">Vue.js Development</h3><p class="service-desc">Reactive, performant frontends with Vue 3 and modern composition API patterns.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/></svg></div><h3 class="service-title">Flutter Development</h3><p class="service-desc">Cross-platform mobile apps with native performance and beautiful UI.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 0 20"/></svg></div><h3 class="service-title">React.js Development</h3><p class="service-desc">Dynamic SPAs and component-driven interfaces that users love.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3 class="service-title">Node.js Development</h3><p class="service-desc">High-performance APIs and real-time applications at scale.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h3 class="service-title">DotNet Development</h3><p class="service-desc">Enterprise applications with Microsoft's powerful ecosystem.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="service-title">REST API Development</h3><p class="service-desc">Well-documented, versioned APIs designed for integration and scale.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div><h3 class="service-title">Database Design</h3><p class="service-desc">Optimized schemas, indexing strategies, and data architecture.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><h3 class="service-title">CRM Development</h3><p class="service-desc">Custom CRM solutions that streamline sales and customer relationships.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div><h3 class="service-title">ERP Development</h3><p class="service-desc">Integrated business management systems for operations at scale.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><h3 class="service-title">Multi-Tenant SaaS</h3><p class="service-desc">Isolated tenant architectures with shared infrastructure efficiency.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93L12 22l-.75-12.07A4.001 4.001 0 0 1 12 2z"/></svg></div><h3 class="service-title">AI Integration</h3><p class="service-desc">Intelligent features powered by modern AI APIs and workflows.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3 class="service-title">Dashboard Development</h3><p class="service-desc">Data-rich admin panels and analytics dashboards that inform decisions.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="service-title">Bug Fixing</h3><p class="service-desc">Rapid diagnosis and resolution of critical production issues.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h3 class="service-title">Performance Optimization</h3><p class="service-desc">Speed improvements through caching, query optimization, and profiling.</p></article>
+          <article class="service-card glass-card reveal"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h3 class="service-title">Cloud Deployment</h3><p class="service-desc">CI/CD pipelines and cloud infrastructure on AWS and DigitalOcean.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Featured Projects</span>
+          <h2 class="section-title" id="projects-title">Work That <span class="gradient-text">Speaks</span></h2>
+          <p class="section-subtitle">A selection of production applications I've architected and built.</p>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="images/trvler.png" alt="Trvler.co travel platform screenshot" width="640" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="project-content">
+              <span class="project-label">Travel Platform</span>
+              <h3 class="project-title">Trvler.co</h3>
+              <p class="project-overview">A comprehensive travel discovery platform featuring hotels, attractions, and restaurants with SEO-optimized dynamic routing.</p>
+              <div class="project-tech"><span class="tag">Vue 3</span><span class="tag">Laravel</span><span class="tag">SEO</span></div>
+              <div class="project-meta">
+                <div class="project-meta-item"><h4>Problem</h4><p>Travelers needed a unified platform to discover and plan trips across multiple categories.</p></div>
+                <div class="project-meta-item"><h4>Solution</h4><ul><li>Hotels &amp; accommodations</li><li>Attractions &amp; activities</li><li>Restaurants &amp; dining</li><li>Dynamic SEO routing</li></ul></div>
+              </div>
+              <div class="project-actions">
+                <a href="https://trvler.co/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="images/Saas.png" alt="WorkLoom SaaS employee management platform screenshot" width="640" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="project-content">
+              <span class="project-label">SaaS Platform</span>
+              <h3 class="project-title">WorkLoom SaaS</h3>
+              <p class="project-overview">A multi-tenant employee management platform with payroll, attendance, billing, surveys, and real-time dashboards.</p>
+              <div class="project-tech"><span class="tag">Laravel</span><span class="tag">Vue.js</span><span class="tag">Multi-Tenant</span></div>
+              <div class="project-meta">
+                <div class="project-meta-item"><h4>Problem</h4><p>Businesses struggled to manage workforce operations across multiple locations and tenants.</p></div>
+                <div class="project-meta-item"><h4>Solution</h4><ul><li>Multi-tenant architecture</li><li>Payroll &amp; attendance</li><li>Billing &amp; invoicing</li><li>Employee surveys</li><li>Analytics dashboards</li></ul></div>
+              </div>
+              <div class="project-actions">
+                <a href="https://stagging.metrotorontohandyman.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="images/hirechoices.png" alt="Hire Choices recruitment platform screenshot" width="640" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="project-content">
+              <span class="project-label">Recruitment</span>
+              <h3 class="project-title">Hire Choices</h3>
+              <p class="project-overview">A modern recruitment platform connecting employers with talent through online job listings and streamlined hiring workflows.</p>
+              <div class="project-tech"><span class="tag">Laravel</span><span class="tag">Vue.js</span><span class="tag">MySQL</span></div>
+              <div class="project-meta">
+                <div class="project-meta-item"><h4>Problem</h4><p>Companies needed an efficient way to post jobs and manage the full recruitment lifecycle online.</p></div>
+                <div class="project-meta-item"><h4>Solution</h4><ul><li>Online job postings</li><li>Applicant tracking</li><li>Employer dashboards</li><li>Candidate profiles</li></ul></div>
+              </div>
+              <div class="project-actions">
+                <a href="https://www.hirechoices.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="images/flexemarket.png" alt="Flexe Market B2B marketplace screenshot" width="640" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="project-content">
+              <span class="project-label">B2B Marketplace</span>
+              <h3 class="project-title">Flexe Market</h3>
+              <p class="project-overview">A B2B marketplace platform enabling wholesale trade, vendor management, and bulk ordering for business clients.</p>
+              <div class="project-tech"><span class="tag">Laravel</span><span class="tag">React.js</span><span class="tag">REST API</span></div>
+              <div class="project-meta">
+                <div class="project-meta-item"><h4>Problem</h4><p>B2B buyers and suppliers lacked a centralized platform for wholesale transactions and vendor relationships.</p></div>
+                <div class="project-meta-item"><h4>Solution</h4><ul><li>Vendor &amp; buyer portals</li><li>Bulk ordering system</li><li>Inventory management</li><li>Order tracking &amp; invoicing</li><li>Business analytics</li></ul></div>
+              </div>
+              <div class="project-actions">
+                <a href="https://www.flexemarket.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upwork -->
+    <section class="section" id="upwork" aria-labelledby="upwork-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="upwork-card glass-card reveal">
+          <div class="upwork-icon" aria-hidden="true">
+            <svg class="upwork-wordmark" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="19" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text>
+            </svg>
+          </div>
+          <div class="upwork-content">
+            <span class="section-label">Freelance Platform</span>
+            <h2 class="upwork-title" id="upwork-title">Hire Me on <span class="gradient-text">Upwork</span></h2>
+            <p class="upwork-desc">Looking for an experienced Full Stack Developer? I'm available on Upwork for freelance, contract, and long-term remote projects. Feel free to review my profile, work history, and send me an invitation to discuss your project.</p>
+            <a href="https://www.upwork.com/freelancers/~0165bfcf24def0e63f?mp_source=share" class="btn btn-primary upwork-cta" target="_blank" rel="noopener noreferrer">
+              <span class="upwork-btn-badge" aria-hidden="true">upwork</span>
+              View My Upwork Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Experience</span>
+          <h2 class="section-title" id="experience-title">Years of <span class="gradient-text">Impact</span></h2>
+          <p class="section-subtitle">Delivering production-grade software across diverse industries and domains.</p>
+        </header>
+        <div class="experience-timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">SaaS Platforms</h3>
+              <p class="timeline-desc">Architected and built multi-tenant SaaS products with subscription billing, role-based access, and scalable cloud infrastructure serving thousands of users.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">CRM &amp; ERP Systems</h3>
+              <p class="timeline-desc">Developed custom CRM and ERP solutions that automate sales pipelines, inventory management, and business operations for enterprise clients.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">Enterprise Applications</h3>
+              <p class="timeline-desc">Built secure, high-performance enterprise software with complex workflows, integrations, and compliance requirements.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">E-Commerce &amp; Travel</h3>
+              <p class="timeline-desc">Created e-commerce marketplaces and travel platforms with dynamic content, SEO optimization, and seamless user experiences.</p>
+            </div>
+          </div>
+        </div>
+        <div class="experience-highlight glass-card reveal">
+          <div class="experience-highlight-value">8+</div>
+          <div class="experience-highlight-label">Years of Professional Software Development Experience</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Development Process -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Process</span>
+          <h2 class="section-title" id="process-title">How I <span class="gradient-text">Work</span></h2>
+          <p class="section-subtitle">A proven development process that ensures quality delivery on time and on budget.</p>
+        </header>
+        <div class="process-timeline">
+          <div class="process-step glass-card reveal"><div class="process-number">1</div><h3 class="process-title">Discovery</h3><p class="process-desc">Understanding your goals, users, and technical requirements.</p></div>
+          <div class="process-step glass-card reveal"><div class="process-number">2</div><h3 class="process-title">Planning</h3><p class="process-desc">Architecture design, tech stack selection, and roadmap creation.</p></div>
+          <div class="process-step glass-card reveal"><div class="process-number">3</div><h3 class="process-title">UI/UX Design</h3><p class="process-desc">Wireframes, prototypes, and pixel-perfect interface design.</p></div>
+          <div class="process-step glass-card reveal"><div class="process-number">4</div><h3 class="process-title">Development</h3><p class="process-desc">Agile sprints with clean code and regular progress updates.</p></div>
+          <div class="process-step glass-card reveal"><div class="process-number">5</div><h3 class="process-title">Testing</h3><p class="process-desc">Rigorous QA, performance testing, and security audits.</p></div>
+          <div class="process-step glass-card reveal"><div class="process-number">6</div><h3 class="process-title">Deployment</h3><p class="process-desc">CI/CD setup, cloud deployment, and go-live support.</p></div>
+          <div class="process-step glass-card reveal"><div class="process-number">7</div><h3 class="process-title">Maintenance</h3><p class="process-desc">Ongoing support, updates, and feature enhancements.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Hire Me -->
+    <section class="section" id="why-hire" aria-labelledby="why-hire-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Why Hire Me</span>
+          <h2 class="section-title" id="why-hire-title">The <span class="gradient-text">Difference</span> I Bring</h2>
+        </header>
+        <div class="features-grid">
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="feature-title">Clean Architecture</h3><p class="feature-desc">Maintainable, testable codebases following SOLID principles and industry best practices.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3 class="feature-title">Fast Delivery</h3><p class="feature-desc">Efficient development cycles without compromising on quality or attention to detail.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3 class="feature-title">Production Ready Code</h3><p class="feature-desc">Battle-tested code deployed to real users — not just prototypes or demos.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/></svg></div><h3 class="feature-title">Mobile Responsive</h3><p class="feature-desc">Every interface optimized for mobile, tablet, and desktop experiences.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div><h3 class="feature-title">SEO Optimized</h3><p class="feature-desc">Built-in SEO best practices for maximum visibility and organic reach.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h3 class="feature-title">Scalable Systems</h3><p class="feature-desc">Architectures designed to grow with your business from day one.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div><h3 class="feature-title">Modern UI</h3><p class="feature-desc">Premium, intuitive interfaces that delight users and build trust.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="feature-title">Long Term Support</h3><p class="feature-desc">Committed partnership beyond launch with maintenance and enhancements.</p></article>
+          <article class="feature-card glass-card reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3 class="feature-title">Excellent Communication</h3><p class="feature-desc">Clear, proactive updates throughout every phase of the project.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Testimonials</span>
+          <h2 class="section-title" id="testimonials-title">What Clients <span class="gradient-text">Say</span></h2>
+        </header>
+        <div class="testimonial-slider reveal" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div class="testimonial-track" id="testimonial-track">
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-card glass-card">
+                <p class="testimonial-quote">Asad is an exceptional developer. He is professional, communicative, and delivered the full source code exactly as requested. The project was handled with great care and transparency. I highly recommend him for any complex web development projects and I will definitely work with him again.</p>
+                <footer class="testimonial-source">
+                  <span class="upwork-client-badge">
+                    <svg class="upwork-client-badge__icon" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="0" y="19" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text></svg>
+                    <span>Upwork Client</span>
+                  </span>
+                </footer>
+              </blockquote>
+            </div>
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-card glass-card">
+                <p class="testimonial-quote">I'm truly impressed with this agency! They turned my ideas into a beautifully designed and perfectly functional website. Their communication, creativity, and attention to detail made the whole experience smooth and enjoyable.</p>
+                <footer class="testimonial-source">
+                  <span class="upwork-client-badge">
+                    <svg class="upwork-client-badge__icon" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="0" y="19" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text></svg>
+                    <span>Upwork Client</span>
+                  </span>
+                </footer>
+              </blockquote>
+            </div>
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-card glass-card">
+                <p class="testimonial-quote">I had an excellent experience working with this Laravel developer. They delivered a high-quality, responsive admin dashboard with clean code, great performance, and modern data visualization. Communication was clear, deadlines were met, and they were proactive throughout the project. Highly professional and skilled, I'd gladly work with them again.</p>
+                <footer class="testimonial-source">
+                  <span class="upwork-client-badge">
+                    <svg class="upwork-client-badge__icon" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="0" y="19" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text></svg>
+                    <span>Upwork Client</span>
+                  </span>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+          <div class="testimonial-nav">
+            <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+            <div class="testimonial-dots" id="testimonial-dots" role="tablist"></div>
+            <button class="testimonial-btn" id="testimonial-next" aria-label="Next testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+          </div>
+        </div>
+
+        <div class="upwork-testimonials reveal">
+          <div class="upwork-testimonials-header">
+            <h3 class="upwork-testimonials-title">Reviews from <span class="gradient-text">Upwork Clients</span></h3>
+            <p class="upwork-testimonials-subtitle">Verified feedback from clients I've worked with on Upwork.</p>
+          </div>
+          <div class="upwork-testimonials-grid">
+            <blockquote class="upwork-testimonial-card glass-card">
+              <p class="upwork-testimonial-quote">Asad is an exceptional developer. He is professional, communicative, and delivered the full source code exactly as requested. The project was handled with great care and transparency. I highly recommend him for any complex web development projects and I will definitely work with him again.</p>
+              <footer class="testimonial-source">
+                <span class="upwork-client-badge">
+                  <svg class="upwork-client-badge__icon" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="0" y="19" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text></svg>
+                  <span>Upwork Client</span>
+                </span>
+              </footer>
+            </blockquote>
+            <blockquote class="upwork-testimonial-card glass-card">
+              <p class="upwork-testimonial-quote">I'm truly impressed with this agency! They turned my ideas into a beautifully designed and perfectly functional website. Their communication, creativity, and attention to detail made the whole experience smooth and enjoyable.</p>
+              <footer class="testimonial-source">
+                <span class="upwork-client-badge">
+                  <svg class="upwork-client-badge__icon" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="0" y="19" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text></svg>
+                  <span>Upwork Client</span>
+                </span>
+              </footer>
+            </blockquote>
+            <blockquote class="upwork-testimonial-card glass-card">
+              <p class="upwork-testimonial-quote">I had an excellent experience working with this Laravel developer. They delivered a high-quality, responsive admin dashboard with clean code, great performance, and modern data visualization. Communication was clear, deadlines were met, and they were proactive throughout the project. Highly professional and skilled, I'd gladly work with them again.</p>
+              <footer class="testimonial-source">
+                <span class="upwork-client-badge">
+                  <svg class="upwork-client-badge__icon" viewBox="0 0 88 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="0" y="19" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#14A800" letter-spacing="-0.5">upwork</text></svg>
+                  <span>Upwork Client</span>
+                </span>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="upwork-testimonials-cta">
+            <a href="https://www.upwork.com/freelancers/~0165bfcf24def0e63f?mp_source=share" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <span class="upwork-btn-badge" aria-hidden="true">upwork</span>
+              View All Reviews on Upwork
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">FAQ</span>
+          <h2 class="section-title" id="faq-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        </header>
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">How long does a project typically take?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Project timelines vary based on scope and complexity. A typical MVP takes 4–8 weeks, while full-scale SaaS platforms may take 3–6 months. I provide detailed timelines during the discovery phase.</div></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Which technologies do you use?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><div class="faq-answer-inner">I specialize in Laravel, Vue.js, React.js, Node.js, PHP, DotNet, Flutter, and cloud technologies including AWS and DigitalOcean. I select the best stack for each project's specific needs.</div></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Do you work remotely?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Yes, I work fully remotely with clients worldwide. I'm experienced in async communication, video calls, and project management tools to ensure smooth collaboration across time zones.</div></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Are you available for freelance work?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Absolutely. I'm available for freelance projects, contract work, and long-term remote positions. Reach out to discuss your project requirements and availability.</div></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Can you maintain existing applications?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Yes, I offer maintenance, bug fixing, performance optimization, and feature enhancements for existing applications built with Laravel, Vue.js, React, Node.js, and other modern frameworks.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title" id="contact-title">Let's Build Something <span class="gradient-text">Great</span></h2>
+          <p class="section-subtitle">Have a project in mind? I'd love to hear about it. Let's discuss how I can help bring your vision to life.</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Get in Touch</h3>
+            <p>Whether you need a full SaaS platform, a quick feature addition, or ongoing development support — I'm here to help. Reach out and let's start the conversation.</p>
+            <div class="contact-links">
+              <a href="mailto:rajaassad32@gmail.com" class="contact-link">
+                <div class="contact-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                <div class="contact-link-text"><span>Email</span><strong>rajaassad32@gmail.com</strong></div>
+              </a>
+              <a href="https://www.linkedin.com/in/assad-raja-788b43299/" class="contact-link" target="_blank" rel="noopener noreferrer">
+                <div class="contact-link-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 4.126 0 2.063 2.063 0 0 1-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div>
+                <div class="contact-link-text"><span>LinkedIn</span><strong>linkedin.com/in/assadraja</strong></div>
+              </a>
+              <a href="https://github.com/rajaasad32" class="contact-link" target="_blank" rel="noopener noreferrer">
+                <div class="contact-link-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></div>
+                <div class="contact-link-text"><span>GitHub</span><strong>github.com/rajaasad32</strong></div>
+              </a>
+              <a href="https://wa.me/923242429144" class="contact-link" target="_blank" rel="noopener noreferrer">
+                <div class="contact-link-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></div>
+                <div class="contact-link-text"><span>WhatsApp</span><strong>+92 324 2429144</strong></div>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form glass-card reveal reveal-delay-2" id="contact-form" aria-label="Contact form" novalidate>
+            <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-row">
+              <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name"></div>
+              <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="john@company.com" required autocomplete="email"></div>
+            </div>
+            <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Project Inquiry" required></div>
+            <div class="form-group"><label for="budget">Budget Range</label><select id="budget" name="budget"><option value="">Select a range</option><option value="5k-10k">$5,000 – $10,000</option><option value="10k-25k">$10,000 – $25,000</option><option value="25k-50k">$25,000 – $50,000</option><option value="50k+">$50,000+</option></select></div>
+            <div class="form-group"><label for="message">Project Details</label><textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea></div>
+            <div id="form-status" class="form-status" role="alert" aria-live="polite"></div>
+            <button type="submit" class="btn btn-primary" id="contact-submit" style="width: 100%;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-name">Assad Raja</div>
+        <div class="footer-title">Full Stack Software Engineer</div>
+        <div class="footer-tech">Laravel &bull; Vue.js &bull; React.js &bull; Node.js</div>
+        <div class="footer-availability">Available for Freelance &amp; Remote Opportunities</div>
+        <nav class="footer-social" aria-label="Social media links">
+          <a href="https://github.com/rajaasad32" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+          <a href="https://www.linkedin.com/in/assad-raja-788b43299/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 4.126 0 2.063 2.063 0 0 1-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="mailto:rajaassad32@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+          <a href="https://wa.me/923242429144" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 Assad Raja. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
